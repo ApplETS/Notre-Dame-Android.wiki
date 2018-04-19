@@ -1,5 +1,3 @@
-## Architecture
-
 L'architecture de l'application repose sur les [Android Architecture Components](https://developer.android.com/topic/libraries/architecture/index.html) (AAC). Plus précisément, elle utilise les composantes suivantes :
 
 * [LiveData](https://developer.android.com/reference/android/arch/lifecycle/LiveData.html)
