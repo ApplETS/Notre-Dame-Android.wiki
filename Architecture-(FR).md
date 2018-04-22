@@ -16,3 +16,7 @@ L'application utilise l'architecture [MVVM](https://fr.wikipedia.org/wiki/Mod%C3
 | DB | La base de données utilise la librairie [Room](https://developer.android.com/training/data-storage/room/index.html) afin de persister les données de l’application. Les données sollicitées sont retournées sous la forme d’un `LiveData`. |
 | API | Les modules d'API ont la responsabilité de transmettre des requêtes à un service web afin de récupérer les données. Pour ce faire, les modules d'API utilisent la librairie [Retrofit](http://square.github.io/retrofit/). Cette dernière retourne un objet de l'interface [`Retrofit2.Call`](https://square.github.io/retrofit/2.x/retrofit/retrofit2/Call.html). Cet objet est adapté en LiveData avant d’être retourné. |
 | `ApiResponse` | Un `ApiReponse` représente une réponse retournée par un service web. `ApiResponse` permet la conversion des objets de l'interface [`Retrofit2.Call`](https://square.github.io/retrofit/2.x/retrofit/retrofit2/Call.html) en LiveData. |
+
+## Structure du projet
+La vue architecturale suivante présente les paquetages importants du projet. Les liens représentent les relations parent-enfant entre ces paquetages.
+![](https://github.com/ApplETS/Notre-Dame-Android/blob/master/docs/images/project_layout_view_etsmobile_android.png)
