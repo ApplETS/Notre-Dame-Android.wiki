@@ -18,5 +18,5 @@ This application uses a [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%
 | `ApiResponse` | An `ApiResponse` represents a response returned by a web service. `ApiResponse` allows the conversion of [`Retrofit2.Call`](https://square.github.io/retrofit/2.x/retrofit/retrofit2/Call.html) into a `LiveData`. |
 
 ## Project Layout View
-This architectural view contains elements that represent this project's important directories and relationships that represent a parent-child relationship between these directories. 
+This architectural view contains elements that represent this project's important packages and relationships that represent a parent-child relationship between these packages. 
 ![](https://github.com/ApplETS/Notre-Dame-Android/blob/master/docs/images/project_layout_view_etsmobile_android.png)
