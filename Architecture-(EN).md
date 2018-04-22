@@ -17,6 +17,6 @@ This application uses a [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%
 | API | API modules are responsible for sending requests to a webservice to retrieve data. To do this, they use the [Retrofit](http://square.github.io/retrofit/) HTTP library. It returns an object of the interface [`Retrofit2.Call`](https://square.github.io/retrofit/2.x/retrofit/retrofit2/Call.html). This object is converted to a `LiveData` before being returned. |
 | `ApiResponse` | An `ApiResponse` represents a response returned by a web service. `ApiResponse` allows the conversion of [`Retrofit2.Call`](https://square.github.io/retrofit/2.x/retrofit/retrofit2/Call.html) into a `LiveData`. |
 
-## Project Layout View
+## Project Layout
 This architectural view contains elements that represent this project's important packages and relationships that represent a parent-child relationship between these packages. 
 ![](https://github.com/ApplETS/Notre-Dame-Android/blob/master/docs/images/project_layout_view_etsmobile_android.png)
