@@ -1,4 +1,4 @@
-L'application utilise l'architecture [MVVM](https://fr.wikipedia.org/wiki/Mod%C3%A8le-vue-vue_mod%C3%A8le) en se reposant sur les [Android Architecture Components](https://developer.android.com/topic/libraries/architecture/index.html) (AAC). Plus précisément, elle utilise les composantes suivantes :
+L'application utilise une architecture reposant sur les [Android Architecture Components](https://developer.android.com/topic/libraries/architecture/index.html) (AAC). Plus précisément, elle utilise les composantes suivantes :
 
 * [LiveData](https://developer.android.com/reference/android/arch/lifecycle/LiveData.html)
 * [ViewModel](https://developer.android.com/reference/android/arch/lifecycle/ViewModel.html)
