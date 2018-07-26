@@ -11,3 +11,8 @@ Un autre désavantage est que la vue dépendra également de la représentation 
 Quoi qu’il en soit, il serait préférable que le projet ait plusieurs représentations du modèle afin de réduire le couplage, minimiser les impacts des changements, etc.
 
 # Les modèles du projet
+_Rédaction en cours ..._
+
+# Références
+* https://youtu.be/3Mq5newPdck?t=1466
+* https://overflow.buffer.com/2017/12/21/even-map-though-data-model-mapping-android-apps/
