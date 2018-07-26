@@ -16,7 +16,3 @@ This application uses an architecture based on the [Android Architecture Compone
 | DB | The database module uses the [Room](https://developer.android.com/training/data-storage/room/index.html) persistence library to persist the app's data. Requested data is returned as `LiveData`s. |
 | API | API modules are responsible for sending requests to a webservice to retrieve data. To do this, they use the [Retrofit](http://square.github.io/retrofit/) HTTP library. It returns an object of the interface [`Retrofit2.Call`](https://square.github.io/retrofit/2.x/retrofit/retrofit2/Call.html). This object is converted to a `LiveData` before being returned. |
 | `ApiResponse` | An `ApiResponse` represents a response returned by a web service. `ApiResponse` allows the conversion of [`Retrofit2.Call`](https://square.github.io/retrofit/2.x/retrofit/retrofit2/Call.html) into a `LiveData`. |
-
-## Project Layout
-This architectural view contains elements that represent this project's important packages and relationships that represent a parent-child relationship between these packages. 
-![](https://github.com/ApplETS/Notre-Dame-Android/blob/master/docs/images/project_layout_view_etsmobile_android.png)
