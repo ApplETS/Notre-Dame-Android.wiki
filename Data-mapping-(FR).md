@@ -11,7 +11,12 @@ Un autre désavantage de l'utilisation d'un seul modèle est que la vue dépendr
 Bref, il serait préférable que le projet ait des modèles spécifiques pour le client, la base de données et le service web, et ce dans le but de réduire le couplage, minimiser les impacts des changements, etc.
 
 # Les modèles du projet
-_Rédaction en cours ..._
+
+| Utilisation     | Description                                                  | Caractéristique                  | Emplacement                                                                                                                                     |
+|-----------------|--------------------------------------------------------------|----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| Service web     | Représentations des données retournées par un service web    | Munies du préfixe « Api »        | [response](https://github.com/ApplETS/Notre-Dame-Android/tree/master/repository/src/main/kotlin/ca/etsmtl/repository/data/api/response) |
+| Base de données | Représentations des données stockées dans la base de données | Munies du suffixe « Entity »     | [entity](https://github.com/ApplETS/Notre-Dame-Android/tree/master/repository/src/main/kotlin/ca/etsmtl/repository/data/db/entity)              |
+| Client          | Représentations des données utilisées par le client          | Dénuées de suffixe ou de préfixe | [model](https://github.com/ApplETS/Notre-Dame-Android/tree/master/repository/src/main/kotlin/ca/etsmtl/repository/data/model)                   |
 
 # Références
 * https://youtu.be/3Mq5newPdck?t=1466
