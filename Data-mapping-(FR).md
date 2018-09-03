@@ -19,9 +19,9 @@ Bref, il serait préférable que le projet ait des modèles spécifiques pour le
 | Client          | Représentations des données utilisées par le client          | Dénuées de suffixe ou de préfixe | [model](https://github.com/ApplETS/Notre-Dame-Android/tree/master/repository/src/main/kotlin/ca/etsmtl/repository/data/model)                   |
 
 # Les « mappers »
-Les « mappers » du projet sont des [extensions](https://kotlinlang.org/docs/reference/extensions.html). Ceux-ci sont utilisées pour effectuer la conversion d'un modèle à un autre.
+Les « mappers » du projet sont des [extensions](https://kotlinlang.org/docs/reference/extensions.html). Ceux-ci sont utilisés pour effectuer la conversion d'un modèle à un autre.
 
-Actuellement, l'application utilise l'API de Signets et les données retournées par celles-ci ne sont pas généralement pas directement stockable dans la base de données. Pour ce faire, ils doivent souvent être munies d'un ou plusieurs attributs supplémentaires. Les extensions s'occupant de cette tâches ont placées dans le fichier [SignetsApiMapperExt](https://github.com/ApplETS/Notre-Dame-Android/blob/master/repository/src/main/kotlin/ca/etsmtl/repository/data/api/response/mapper/SignetsApiMapperExt.kt). Voici un [exemple](https://github.com/ApplETS/Notre-Dame-Android/blob/master/repository/src/main/kotlin/ca/etsmtl/repository/data/api/response/mapper/SignetsApiMapperExt.kt#L148) : 
+Actuellement, l'application utilise l'API de [Signets](https://signets-ens.etsmtl.ca/Secure/WebServices/SignetsMobile.asmx) et, généralement, les données retournées par celles-ci ne peuvent pas être directement stockées dans la base de données. Pour ce faire, elles doivent souvent être munies d'un ou plusieurs attributs supplémentaires. Les extensions s'occupant de cette tâche ont été placées dans le fichier [SignetsApiMapperExt](https://github.com/ApplETS/Notre-Dame-Android/blob/master/repository/src/main/kotlin/ca/etsmtl/repository/data/api/response/mapper/SignetsApiMapperExt.kt). Voici un [exemple](https://github.com/ApplETS/Notre-Dame-Android/blob/master/repository/src/main/kotlin/ca/etsmtl/repository/data/api/response/mapper/SignetsApiMapperExt.kt#L148) : 
 ```kotlin
 fun ApiSeance.toSeanceEntity(cours: Cours) = SeanceEntity(
         this.dateDebut,
@@ -36,7 +36,7 @@ fun ApiSeance.toSeanceEntity(cours: Cours) = SeanceEntity(
 ```
 Dans cet exemple, l'objet ApiSeance est recopié tel quel et muni du sigle et du cours de la session. Cela permettra, par après, de retrouver les séances selon un cours donné à partir de la base de données. 
 
-Ensuite, en ce qui concerne les entités de la base de données, les extensions placées dans [SignetsDbMapperExt](https://github.com/ApplETS/Notre-Dame-Android/blob/master/repository/src/main/kotlin/ca/etsmtl/repository/data/db/entity/mapper/SignetsDbMapperExt.kt) s'occupe de les convertir vers des modèles qui pourront être utilisés par le client.
+Ensuite, en ce qui concerne les entités de la base de données, les extensions placées dans le fichier [SignetsDbMapperExt](https://github.com/ApplETS/Notre-Dame-Android/blob/master/repository/src/main/kotlin/ca/etsmtl/repository/data/db/entity/mapper/SignetsDbMapperExt.kt) se chargent de les convertir vers des modèles qui pourront être utilisés par le client.
 
 # Références
 * https://youtu.be/3Mq5newPdck?t=1466
